@@ -1,0 +1,21 @@
+# Only ship the gateway source and its public setup instructions.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/start.bat
+!/requirements.txt
+!/pyproject.toml
+!/main.py
+!/src/
+/src/*
+!/src/model_dial/
+/src/model_dial/*
+!/src/model_dial/__init__.py
+!/src/model_dial/decoder.py
+!/src/model_dial/gateway.py
+!/src/model_dial/ledger.py
+!/src/model_dial/profiles.py
+!/src/model_dial/server.py
+!/src/model_dial/store.py
+!/src/model_dial/wire.py

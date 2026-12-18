@@ -1,0 +1,7 @@
+[project]
+name = "model-dial"
+version = "0.2.1"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
